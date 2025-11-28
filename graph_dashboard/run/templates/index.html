@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Graph Attack Matcher</title>
+
+  <style>
+    :root{
+      --bg:#0f1113;
+      --card:#121316;
+      --muted:#cfd8dc;
+      --accent:#2196F3;
+      --accent-dark:#1976D2;
+      --input-bg:#1b1d1f;
+    }
+
+    html,body{
+      height:100%;
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(180deg, #070708 0%, var(--bg) 100%);
+      color:var(--muted);
+    }
+
+    .page {
+      min-height:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:32px;
+      box-sizing:border-box;
+    }
+
+    .card{
+      width:100%;
+      max-width:720px;
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:12px;
+      padding:28px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+      text-align:center;
+      border: 1px solid rgba(255,255,255,0.03);
+    }
+
+    h1{
+      margin:0 0 8px 0;
+      font-size:1.6rem;
+      letter-spacing:0.2px;
+    }
+
+    p.lead{
+      margin:0 0 22px 0;
+      color: #aebac0;
+      font-size:0.98rem;
+    }
+
+    form {
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:16px;
+    }
+
+    .file-row{
+      width:100%;
+      display:flex;
+      gap:12px;
+      align-items:center;
+      justify-content:center;
+      flex-wrap:wrap;
+    }
+
+    .file-input {
+      display:inline-flex;
+      align-items:center;
+      gap:12px;
+      padding:12px 14px;
+      background:var(--input-bg);
+      border-radius:8px;
+      border:1px solid rgba(255,255,255,0.03);
+      cursor:pointer;
+      max-width:100%;
+    }
+
+    input[type="file"]{
+      position:relative;
+      opacity:0;
+      width:1px;
+      height:1px;
+      overflow:hidden;
+      pointer-events:auto;
+    }
+
+    .file-label {
+      display:inline-block;
+      font-size:0.95rem;
+      color:var(--muted);
+      white-space:nowrap;
+      text-overflow:ellipsis;
+      overflow:hidden;
+      max-width:380px;
+    }
+
+    .no-file { color:#8b9296; font-size:0.95rem; }
+
+    input[type="submit"]{
+      margin-top:6px;
+      padding:10px 20px;
+      border:none;
+      border-radius:8px;
+      background:var(--accent);
+      color:#fff;
+      cursor:pointer;
+      font-weight:600;
+      font-size:0.98rem;
+      transition:background .12s ease, transform .06s ease;
+    }
+
+    input[type="submit"]:hover{ background:var(--accent-dark); transform:translateY(-1px); }
+    input[type="submit"]:active{ transform:translateY(0); }
+
+    .hint { font-size:0.85rem; color:#9aa6ab; margin-top:6px; }
+
+    @media (max-width:480px){
+      .card{ padding:20px; border-radius:10px; }
+      .file-label{ max-width:220px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <main class="card" role="main" aria-labelledby="pageTitle">
+      <h1 id="pageTitle"> Behavioral Graph Attack Matcher</h1>
+      <p class="lead">Upload a user activity <code>.gml</code> file to detect matching CAPEC attack patterns.</p>
+
+      <form action="/" method="POST" enctype="multipart/form-data" aria-describedby="uploadHint">
+        <div class="file-row" role="group" aria-label="GML file upload">
+          <label class="file-input" for="gmlFile">
+            <input id="gmlFile" name="file" type="file" accept=".gml" required
+                   onchange="document.getElementById('fileName').textContent = this.files && this.files.length ? this.files[0].name : 'No file chosen'">
+            <span class="file-label" id="fileName">No file chosen</span>
+          </label>
+        </div>
+
+        <input type="submit" value="Run Matching" />
+        <div id="uploadHint" class="hint">Only upload .gml files. Matching runs on the server after you submit.</div>
+      </form>
+    </main>
+  </div>
+
+  <script>
+    (function(){
+      const inp = document.getElementById('gmlFile');
+      const name = document.getElementById('fileName');
+      if (inp && inp.files && inp.files.length) name.textContent = inp.files[0].name;
+    })();
+  </script>
+</body>
+</html>

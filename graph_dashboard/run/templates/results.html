@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Match Results</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #121212;
+      color: #eee;
+      padding: 24px;
+      margin: 0;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 1.8rem;
+      margin: 16px 0 28px 0;
+    }
+
+    .match {
+      background: #1e1e1e;
+      margin: 18px auto;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 980px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+    }
+
+    .match h2 { margin: 0; color: #64b5f6; display:inline-block; }
+    .meta { float: right; text-align: right; }
+    .score { color: #4CAF50; font-size: 1.05rem; margin-bottom: 4px; }
+    .section { margin-top: 10px; line-height: 1.5; }
+    .labels { color: #bfc8cc; font-weight: 700; }
+    .value { color: #e6eef2; }
+    ul.inline { padding-left: 18px; margin: 6px 0; }
+    .btn { display:inline-block; padding:8px 12px; border-radius:8px; background:#2196F3; color:#fff; text-decoration:none; font-weight:600; margin-top:8px; }
+    .debug { background: rgba(255,255,255,0.02); padding:10px; border-radius:8px; margin-top:10px; font-family: monospace; font-size:0.92rem; color:#dfeff6; }
+    .clearfix::after { content: ""; display: table; clear: both; }
+    .small { font-size:0.92rem; color:#9aa6ab; }
+
+    @media (max-width: 720px) {
+      .meta { float: none; text-align:left; margin-top:8px; }
+    }
+  </style>
+</head>
+<body>
+  <h1> Top CAPEC Matches</h1>
+
+  {% for m in matches %}
+  <div class="match">
+    <div class="clearfix">
+      <h2>{{ m.name or m.file }}</h2>
+      <div class="meta">
+        <p class="score">Final similarity: {{ (m.score * 100) | round(1) }}%</p>
+        <p class="small"><span class="labels">CAPEC ID:</span> <span class="value">{{ m.capec_id }}</span></p>
+        <p>
+          <a class="btn" href="{{ url_for('view_graphs') }}?user={{ m.user_graph }}&capec={{ m.capec_graph }}" target="_blank">View Graphs</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div><span class="labels">Name:</span> <span class="value">{{ m.name or 'N/A' }}</span></div>
+      <div style="margin-top:8px;"><span class="labels">Description:</span>
+        <div class="value">{{ m.description or 'N/A' }}</div>
+      </div>
+
+      <div style="margin-top:8px;">
+        <span class="labels">Severity:</span> <span class="value">{{ m.severity or 'N/A' }}</span> |
+        <span class="labels">Likelihood:</span> <span class="value">{{ m.likelihood or 'N/A' }}</span>
+      </div>
+
+      {% if m.related_attack_patterns %}
+      <div class="section">
+        <span class="labels">Related attack patterns:</span>
+        <ul class="inline">
+          {% for r in m.related_attack_patterns %}
+            <li><span class="value">{{ r.capec_id }}</span>{% if r.name %} — <span class="value">{{ r.name }}</span>{% endif %} <em style="color:#9aa6ab">({{ r.nature }})</em></li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+
+      {% if m.consequences %}
+      <div class="section">
+        <span class="labels">Consequences:</span>
+        <ul class="inline">
+          {% for c in m.consequences %}
+            <li><span class="value">
+              {% if c.impact %}Impact: {{ c.impact }}{% else %}{{ c }}{% endif %}
+              {% if c.scope %} — Scope: {{ c.scope | join(', ') }}{% endif %}
+            </span></li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+
+      {% if m.mitigations %}
+      <div class="section">
+        <span class="labels">Mitigations:</span>
+        <ul class="inline">
+          {% for mt in m.mitigations %}
+            <li class="value">{{ mt }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+
+      {% if m.related_weaknesses %}
+      <div class="section">
+        <span class="labels">Related weaknesses (CWEs):</span>
+        <div class="value">{{ m.related_weaknesses | join(', ') }}</div>
+      </div>
+      {% endif %}
+    </div>
+
+    <div class="section">
+      <div class="labels">Matcher output:</div>
+      <div class="debug">
+        <div>Candidate: {{ m.name or m.file }}</div>
+        {% if m.sem_ov is not none %}
+          <div>  Semantic label overlap: {{ (m.sem_ov * 100) | round(1) }}%</div>
+        {% else %}
+          <div>  Semantic label overlap: N/A</div>
+        {% endif %}
+
+        <div>  Top semantic node alignments:</div>
+        {% if m.top_pairs %}
+          <ul>
+            {% for pair in m.top_pairs %}
+              {% if pair|length >= 3 %}
+                <li>    user: '{{ pair[0] }}' was matched to capec: '{{ pair[1] }}'  ({{ pair[2] }})</li>
+              {% else %}
+                <li>    {{ pair }}</li>
+              {% endif %}
+            {% endfor %}
+          </ul>
+        {% else %}
+          <div>    N/A</div>
+        {% endif %}
+
+        {% if m.struct_ov is not none %}
+          <div>  Structural similarity: {{ (m.struct_ov * 100) | round(1) }}%</div>
+        {% else %}
+          <div>  Structural similarity: N/A</div>
+        {% endif %}
+
+        {% if m.ged_norm is not none %}
+          <div>  Normalized GED score: {{ (m.ged_norm * 100) | round(1) }}%</div>
+        {% else %}
+          <div>  Normalized GED score: N/A</div>
+        {% endif %}
+
+        <div>  Final similarity: {{ (m.score * 100) | round(1) }}%</div>
+
+        {% if m.compare_error %}
+          <div style="margin-top:8px; color:#ff9b9b;">Compare error: {{ m.compare_error }}</div>
+        {% endif %}
+        {% if m.debug %}
+          <div style="margin-top:6px; color:#c9d9e6;">Debug: {{ m.debug }}</div>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</body>
+</html>

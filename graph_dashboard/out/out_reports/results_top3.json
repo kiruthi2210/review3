@@ -1,0 +1,740 @@
+{
+  "sequence_action_star_user_12.graphml": [
+    {
+      "capec_id": "114",
+      "name": "Authentication Abuse",
+      "description": "An attacker obtains unauthorized access to an application, service or device either through knowledge of the inherent weaknesses of an authentication mechanism, or by exploiting a flaw in the authentication scheme's implementation. In such an attack an authentication mechanism is functioning but a carefully controlled sequence of events causes the mechanism to grant access to the attacker.",
+      "severity": "Medium",
+      "likelihood": "",
+      "related_attack_patterns": [],
+      "consequences": [],
+      "mitigations": [],
+      "related_weaknesses": [
+        "287",
+        "1244"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3318181818181819,
+      "final": 0.31272727272727274,
+      "capec_path": "capec_graphs\\CAPEC_114.gml",
+      "baseline_mean": 0.12188706534206535,
+      "baseline_std": 0.02163494878003337,
+      "z_score_vs_baseline": 8.820922134117062,
+      "suspicious": true
+    },
+    {
+      "capec_id": "115",
+      "name": "Authentication Bypass",
+      "description": "An attacker gains access to application, service, or device with the privileges of an authorized or privileged user by evading or circumventing an authentication mechanism. The attacker is therefore able to access protected data without authentication ever having taken place.",
+      "severity": "Medium",
+      "likelihood": "",
+      "related_attack_patterns": [],
+      "consequences": [],
+      "mitigations": [],
+      "related_weaknesses": [
+        "287"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3318181818181819,
+      "final": 0.31272727272727274,
+      "capec_path": "capec_graphs\\CAPEC_115.gml",
+      "baseline_mean": 0.12188706534206535,
+      "baseline_std": 0.02163494878003337,
+      "z_score_vs_baseline": 8.820922134117062,
+      "suspicious": true
+    },
+    {
+      "capec_id": "116",
+      "name": "Excavation",
+      "description": "An adversary actively probes the target in a manner that is designed to solicit information that could be leveraged for malicious purposes.",
+      "severity": "Medium",
+      "likelihood": "High",
+      "related_attack_patterns": [
+        {
+          "capec_id": "163",
+          "nature": "CanPrecede"
+        }
+      ],
+      "consequences": [
+        {
+          "scope": [
+            "Confidentiality"
+          ],
+          "impact": "Read Data"
+        }
+      ],
+      "mitigations": [
+        "Minimize error/response output to only what is necessary for functional use or corrective language.",
+        "Remove potentially sensitive information that is not necessary for the application's functionality."
+      ],
+      "related_weaknesses": [
+        "200",
+        "1243"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3318181818181819,
+      "final": 0.31272727272727274,
+      "capec_path": "capec_graphs\\CAPEC_116.gml",
+      "baseline_mean": 0.12188706534206535,
+      "baseline_std": 0.02163494878003337,
+      "z_score_vs_baseline": 8.820922134117062,
+      "suspicious": true
+    }
+  ],
+  "sequence_action_star_user_13.graphml": [
+    {
+      "capec_id": "114",
+      "name": "Authentication Abuse",
+      "description": "An attacker obtains unauthorized access to an application, service or device either through knowledge of the inherent weaknesses of an authentication mechanism, or by exploiting a flaw in the authentication scheme's implementation. In such an attack an authentication mechanism is functioning but a carefully controlled sequence of events causes the mechanism to grant access to the attacker.",
+      "severity": "Medium",
+      "likelihood": "",
+      "related_attack_patterns": [],
+      "consequences": [],
+      "mitigations": [],
+      "related_weaknesses": [
+        "287",
+        "1244"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3369047619047618,
+      "final": 0.3147619047619047,
+      "capec_path": "capec_graphs\\CAPEC_114.gml",
+      "baseline_mean": 0.1205282738095238,
+      "baseline_std": 0.020954553532771685,
+      "z_score_vs_baseline": 9.269279890851937,
+      "suspicious": true
+    },
+    {
+      "capec_id": "115",
+      "name": "Authentication Bypass",
+      "description": "An attacker gains access to application, service, or device with the privileges of an authorized or privileged user by evading or circumventing an authentication mechanism. The attacker is therefore able to access protected data without authentication ever having taken place.",
+      "severity": "Medium",
+      "likelihood": "",
+      "related_attack_patterns": [],
+      "consequences": [],
+      "mitigations": [],
+      "related_weaknesses": [
+        "287"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3369047619047618,
+      "final": 0.3147619047619047,
+      "capec_path": "capec_graphs\\CAPEC_115.gml",
+      "baseline_mean": 0.1205282738095238,
+      "baseline_std": 0.020954553532771685,
+      "z_score_vs_baseline": 9.269279890851937,
+      "suspicious": true
+    },
+    {
+      "capec_id": "116",
+      "name": "Excavation",
+      "description": "An adversary actively probes the target in a manner that is designed to solicit information that could be leveraged for malicious purposes.",
+      "severity": "Medium",
+      "likelihood": "High",
+      "related_attack_patterns": [
+        {
+          "capec_id": "163",
+          "nature": "CanPrecede"
+        }
+      ],
+      "consequences": [
+        {
+          "scope": [
+            "Confidentiality"
+          ],
+          "impact": "Read Data"
+        }
+      ],
+      "mitigations": [
+        "Minimize error/response output to only what is necessary for functional use or corrective language.",
+        "Remove potentially sensitive information that is not necessary for the application's functionality."
+      ],
+      "related_weaknesses": [
+        "200",
+        "1243"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3369047619047618,
+      "final": 0.3147619047619047,
+      "capec_path": "capec_graphs\\CAPEC_116.gml",
+      "baseline_mean": 0.1205282738095238,
+      "baseline_std": 0.020954553532771685,
+      "z_score_vs_baseline": 9.269279890851937,
+      "suspicious": true
+    }
+  ],
+  "sequence_action_star_user_25.graphml": [
+    {
+      "capec_id": "114",
+      "name": "Authentication Abuse",
+      "description": "An attacker obtains unauthorized access to an application, service or device either through knowledge of the inherent weaknesses of an authentication mechanism, or by exploiting a flaw in the authentication scheme's implementation. In such an attack an authentication mechanism is functioning but a carefully controlled sequence of events causes the mechanism to grant access to the attacker.",
+      "severity": "Medium",
+      "likelihood": "",
+      "related_attack_patterns": [],
+      "consequences": [],
+      "mitigations": [],
+      "related_weaknesses": [
+        "287",
+        "1244"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3349462365591398,
+      "final": 0.3139784946236559,
+      "capec_path": "capec_graphs\\CAPEC_114.gml",
+      "baseline_mean": 0.11986933563748081,
+      "baseline_std": 0.012171172364708122,
+      "z_score_vs_baseline": 15.948269995809895,
+      "suspicious": true
+    },
+    {
+      "capec_id": "115",
+      "name": "Authentication Bypass",
+      "description": "An attacker gains access to application, service, or device with the privileges of an authorized or privileged user by evading or circumventing an authentication mechanism. The attacker is therefore able to access protected data without authentication ever having taken place.",
+      "severity": "Medium",
+      "likelihood": "",
+      "related_attack_patterns": [],
+      "consequences": [],
+      "mitigations": [],
+      "related_weaknesses": [
+        "287"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3349462365591398,
+      "final": 0.3139784946236559,
+      "capec_path": "capec_graphs\\CAPEC_115.gml",
+      "baseline_mean": 0.11986933563748081,
+      "baseline_std": 0.012171172364708122,
+      "z_score_vs_baseline": 15.948269995809895,
+      "suspicious": true
+    },
+    {
+      "capec_id": "116",
+      "name": "Excavation",
+      "description": "An adversary actively probes the target in a manner that is designed to solicit information that could be leveraged for malicious purposes.",
+      "severity": "Medium",
+      "likelihood": "High",
+      "related_attack_patterns": [
+        {
+          "capec_id": "163",
+          "nature": "CanPrecede"
+        }
+      ],
+      "consequences": [
+        {
+          "scope": [
+            "Confidentiality"
+          ],
+          "impact": "Read Data"
+        }
+      ],
+      "mitigations": [
+        "Minimize error/response output to only what is necessary for functional use or corrective language.",
+        "Remove potentially sensitive information that is not necessary for the application's functionality."
+      ],
+      "related_weaknesses": [
+        "200",
+        "1243"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3349462365591398,
+      "final": 0.3139784946236559,
+      "capec_path": "capec_graphs\\CAPEC_116.gml",
+      "baseline_mean": 0.11986933563748081,
+      "baseline_std": 0.012171172364708122,
+      "z_score_vs_baseline": 15.948269995809895,
+      "suspicious": true
+    }
+  ],
+  "sequence_action_star_user_27.graphml": [
+    {
+      "capec_id": "114",
+      "name": "Authentication Abuse",
+      "description": "An attacker obtains unauthorized access to an application, service or device either through knowledge of the inherent weaknesses of an authentication mechanism, or by exploiting a flaw in the authentication scheme's implementation. In such an attack an authentication mechanism is functioning but a carefully controlled sequence of events causes the mechanism to grant access to the attacker.",
+      "severity": "Medium",
+      "likelihood": "",
+      "related_attack_patterns": [],
+      "consequences": [],
+      "mitigations": [],
+      "related_weaknesses": [
+        "287",
+        "1244"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3326086956521739,
+      "final": 0.31304347826086953,
+      "capec_path": "capec_graphs\\CAPEC_114.gml",
+      "baseline_mean": 0.10565889257388042,
+      "baseline_std": 0.03576072570333694,
+      "z_score_vs_baseline": 5.799227387278947,
+      "suspicious": true
+    },
+    {
+      "capec_id": "115",
+      "name": "Authentication Bypass",
+      "description": "An attacker gains access to application, service, or device with the privileges of an authorized or privileged user by evading or circumventing an authentication mechanism. The attacker is therefore able to access protected data without authentication ever having taken place.",
+      "severity": "Medium",
+      "likelihood": "",
+      "related_attack_patterns": [],
+      "consequences": [],
+      "mitigations": [],
+      "related_weaknesses": [
+        "287"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3326086956521739,
+      "final": 0.31304347826086953,
+      "capec_path": "capec_graphs\\CAPEC_115.gml",
+      "baseline_mean": 0.10565889257388042,
+      "baseline_std": 0.03576072570333694,
+      "z_score_vs_baseline": 5.799227387278947,
+      "suspicious": true
+    },
+    {
+      "capec_id": "116",
+      "name": "Excavation",
+      "description": "An adversary actively probes the target in a manner that is designed to solicit information that could be leveraged for malicious purposes.",
+      "severity": "Medium",
+      "likelihood": "High",
+      "related_attack_patterns": [
+        {
+          "capec_id": "163",
+          "nature": "CanPrecede"
+        }
+      ],
+      "consequences": [
+        {
+          "scope": [
+            "Confidentiality"
+          ],
+          "impact": "Read Data"
+        }
+      ],
+      "mitigations": [
+        "Minimize error/response output to only what is necessary for functional use or corrective language.",
+        "Remove potentially sensitive information that is not necessary for the application's functionality."
+      ],
+      "related_weaknesses": [
+        "200",
+        "1243"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3326086956521739,
+      "final": 0.31304347826086953,
+      "capec_path": "capec_graphs\\CAPEC_116.gml",
+      "baseline_mean": 0.10565889257388042,
+      "baseline_std": 0.03576072570333694,
+      "z_score_vs_baseline": 5.799227387278947,
+      "suspicious": true
+    }
+  ],
+  "sequence_action_star_user_28.graphml": [
+    {
+      "capec_id": "114",
+      "name": "Authentication Abuse",
+      "description": "An attacker obtains unauthorized access to an application, service or device either through knowledge of the inherent weaknesses of an authentication mechanism, or by exploiting a flaw in the authentication scheme's implementation. In such an attack an authentication mechanism is functioning but a carefully controlled sequence of events causes the mechanism to grant access to the attacker.",
+      "severity": "Medium",
+      "likelihood": "",
+      "related_attack_patterns": [],
+      "consequences": [],
+      "mitigations": [],
+      "related_weaknesses": [
+        "287",
+        "1244"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3318181818181819,
+      "final": 0.31272727272727274,
+      "capec_path": "capec_graphs\\CAPEC_114.gml",
+      "baseline_mean": 0.13182845676043556,
+      "baseline_std": 0.022288250791927165,
+      "z_score_vs_baseline": 8.116330417281045,
+      "suspicious": true
+    },
+    {
+      "capec_id": "115",
+      "name": "Authentication Bypass",
+      "description": "An attacker gains access to application, service, or device with the privileges of an authorized or privileged user by evading or circumventing an authentication mechanism. The attacker is therefore able to access protected data without authentication ever having taken place.",
+      "severity": "Medium",
+      "likelihood": "",
+      "related_attack_patterns": [],
+      "consequences": [],
+      "mitigations": [],
+      "related_weaknesses": [
+        "287"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3318181818181819,
+      "final": 0.31272727272727274,
+      "capec_path": "capec_graphs\\CAPEC_115.gml",
+      "baseline_mean": 0.13182845676043556,
+      "baseline_std": 0.022288250791927165,
+      "z_score_vs_baseline": 8.116330417281045,
+      "suspicious": true
+    },
+    {
+      "capec_id": "116",
+      "name": "Excavation",
+      "description": "An adversary actively probes the target in a manner that is designed to solicit information that could be leveraged for malicious purposes.",
+      "severity": "Medium",
+      "likelihood": "High",
+      "related_attack_patterns": [
+        {
+          "capec_id": "163",
+          "nature": "CanPrecede"
+        }
+      ],
+      "consequences": [
+        {
+          "scope": [
+            "Confidentiality"
+          ],
+          "impact": "Read Data"
+        }
+      ],
+      "mitigations": [
+        "Minimize error/response output to only what is necessary for functional use or corrective language.",
+        "Remove potentially sensitive information that is not necessary for the application's functionality."
+      ],
+      "related_weaknesses": [
+        "200",
+        "1243"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3318181818181819,
+      "final": 0.31272727272727274,
+      "capec_path": "capec_graphs\\CAPEC_116.gml",
+      "baseline_mean": 0.13182845676043556,
+      "baseline_std": 0.022288250791927165,
+      "z_score_vs_baseline": 8.116330417281045,
+      "suspicious": true
+    }
+  ],
+  "sequence_action_star_user_37.graphml": [
+    {
+      "capec_id": "114",
+      "name": "Authentication Abuse",
+      "description": "An attacker obtains unauthorized access to an application, service or device either through knowledge of the inherent weaknesses of an authentication mechanism, or by exploiting a flaw in the authentication scheme's implementation. In such an attack an authentication mechanism is functioning but a carefully controlled sequence of events causes the mechanism to grant access to the attacker.",
+      "severity": "Medium",
+      "likelihood": "",
+      "related_attack_patterns": [],
+      "consequences": [],
+      "mitigations": [],
+      "related_weaknesses": [
+        "287",
+        "1244"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.33285714285714285,
+      "final": 0.31314285714285717,
+      "capec_path": "capec_graphs\\CAPEC_114.gml",
+      "baseline_mean": 0.10019883503401361,
+      "baseline_std": 0.03534530975676007,
+      "z_score_vs_baseline": 6.024675340225049,
+      "suspicious": true
+    },
+    {
+      "capec_id": "115",
+      "name": "Authentication Bypass",
+      "description": "An attacker gains access to application, service, or device with the privileges of an authorized or privileged user by evading or circumventing an authentication mechanism. The attacker is therefore able to access protected data without authentication ever having taken place.",
+      "severity": "Medium",
+      "likelihood": "",
+      "related_attack_patterns": [],
+      "consequences": [],
+      "mitigations": [],
+      "related_weaknesses": [
+        "287"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.33285714285714285,
+      "final": 0.31314285714285717,
+      "capec_path": "capec_graphs\\CAPEC_115.gml",
+      "baseline_mean": 0.10019883503401361,
+      "baseline_std": 0.03534530975676007,
+      "z_score_vs_baseline": 6.024675340225049,
+      "suspicious": true
+    },
+    {
+      "capec_id": "116",
+      "name": "Excavation",
+      "description": "An adversary actively probes the target in a manner that is designed to solicit information that could be leveraged for malicious purposes.",
+      "severity": "Medium",
+      "likelihood": "High",
+      "related_attack_patterns": [
+        {
+          "capec_id": "163",
+          "nature": "CanPrecede"
+        }
+      ],
+      "consequences": [
+        {
+          "scope": [
+            "Confidentiality"
+          ],
+          "impact": "Read Data"
+        }
+      ],
+      "mitigations": [
+        "Minimize error/response output to only what is necessary for functional use or corrective language.",
+        "Remove potentially sensitive information that is not necessary for the application's functionality."
+      ],
+      "related_weaknesses": [
+        "200",
+        "1243"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.33285714285714285,
+      "final": 0.31314285714285717,
+      "capec_path": "capec_graphs\\CAPEC_116.gml",
+      "baseline_mean": 0.10019883503401361,
+      "baseline_std": 0.03534530975676007,
+      "z_score_vs_baseline": 6.024675340225049,
+      "suspicious": true
+    }
+  ],
+  "sequence_action_star_user_39.graphml": [
+    {
+      "capec_id": "114",
+      "name": "Authentication Abuse",
+      "description": "An attacker obtains unauthorized access to an application, service or device either through knowledge of the inherent weaknesses of an authentication mechanism, or by exploiting a flaw in the authentication scheme's implementation. In such an attack an authentication mechanism is functioning but a carefully controlled sequence of events causes the mechanism to grant access to the attacker.",
+      "severity": "Medium",
+      "likelihood": "",
+      "related_attack_patterns": [],
+      "consequences": [],
+      "mitigations": [],
+      "related_weaknesses": [
+        "287",
+        "1244"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3326086956521739,
+      "final": 0.31304347826086953,
+      "capec_path": "capec_graphs\\CAPEC_114.gml",
+      "baseline_mean": 0.10203709453430203,
+      "baseline_std": 0.037340591574575206,
+      "z_score_vs_baseline": 5.650857931757606,
+      "suspicious": true
+    },
+    {
+      "capec_id": "115",
+      "name": "Authentication Bypass",
+      "description": "An attacker gains access to application, service, or device with the privileges of an authorized or privileged user by evading or circumventing an authentication mechanism. The attacker is therefore able to access protected data without authentication ever having taken place.",
+      "severity": "Medium",
+      "likelihood": "",
+      "related_attack_patterns": [],
+      "consequences": [],
+      "mitigations": [],
+      "related_weaknesses": [
+        "287"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3326086956521739,
+      "final": 0.31304347826086953,
+      "capec_path": "capec_graphs\\CAPEC_115.gml",
+      "baseline_mean": 0.10203709453430203,
+      "baseline_std": 0.037340591574575206,
+      "z_score_vs_baseline": 5.650857931757606,
+      "suspicious": true
+    },
+    {
+      "capec_id": "116",
+      "name": "Excavation",
+      "description": "An adversary actively probes the target in a manner that is designed to solicit information that could be leveraged for malicious purposes.",
+      "severity": "Medium",
+      "likelihood": "High",
+      "related_attack_patterns": [
+        {
+          "capec_id": "163",
+          "nature": "CanPrecede"
+        }
+      ],
+      "consequences": [
+        {
+          "scope": [
+            "Confidentiality"
+          ],
+          "impact": "Read Data"
+        }
+      ],
+      "mitigations": [
+        "Minimize error/response output to only what is necessary for functional use or corrective language.",
+        "Remove potentially sensitive information that is not necessary for the application's functionality."
+      ],
+      "related_weaknesses": [
+        "200",
+        "1243"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3326086956521739,
+      "final": 0.31304347826086953,
+      "capec_path": "capec_graphs\\CAPEC_116.gml",
+      "baseline_mean": 0.10203709453430203,
+      "baseline_std": 0.037340591574575206,
+      "z_score_vs_baseline": 5.650857931757606,
+      "suspicious": true
+    }
+  ],
+  "sequence_action_star_user_45.graphml": [
+    {
+      "capec_id": "114",
+      "name": "Authentication Abuse",
+      "description": "An attacker obtains unauthorized access to an application, service or device either through knowledge of the inherent weaknesses of an authentication mechanism, or by exploiting a flaw in the authentication scheme's implementation. In such an attack an authentication mechanism is functioning but a carefully controlled sequence of events causes the mechanism to grant access to the attacker.",
+      "severity": "Medium",
+      "likelihood": "",
+      "related_attack_patterns": [],
+      "consequences": [],
+      "mitigations": [],
+      "related_weaknesses": [
+        "287",
+        "1244"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3318181818181819,
+      "final": 0.31272727272727274,
+      "capec_path": "capec_graphs\\CAPEC_114.gml",
+      "baseline_mean": 0.12385986321316622,
+      "baseline_std": 0.02532595794061366,
+      "z_score_vs_baseline": 7.457463306995718,
+      "suspicious": true
+    },
+    {
+      "capec_id": "115",
+      "name": "Authentication Bypass",
+      "description": "An attacker gains access to application, service, or device with the privileges of an authorized or privileged user by evading or circumventing an authentication mechanism. The attacker is therefore able to access protected data without authentication ever having taken place.",
+      "severity": "Medium",
+      "likelihood": "",
+      "related_attack_patterns": [],
+      "consequences": [],
+      "mitigations": [],
+      "related_weaknesses": [
+        "287"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3318181818181819,
+      "final": 0.31272727272727274,
+      "capec_path": "capec_graphs\\CAPEC_115.gml",
+      "baseline_mean": 0.12385986321316622,
+      "baseline_std": 0.02532595794061366,
+      "z_score_vs_baseline": 7.457463306995718,
+      "suspicious": true
+    },
+    {
+      "capec_id": "116",
+      "name": "Excavation",
+      "description": "An adversary actively probes the target in a manner that is designed to solicit information that could be leveraged for malicious purposes.",
+      "severity": "Medium",
+      "likelihood": "High",
+      "related_attack_patterns": [
+        {
+          "capec_id": "163",
+          "nature": "CanPrecede"
+        }
+      ],
+      "consequences": [
+        {
+          "scope": [
+            "Confidentiality"
+          ],
+          "impact": "Read Data"
+        }
+      ],
+      "mitigations": [
+        "Minimize error/response output to only what is necessary for functional use or corrective language.",
+        "Remove potentially sensitive information that is not necessary for the application's functionality."
+      ],
+      "related_weaknesses": [
+        "200",
+        "1243"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3318181818181819,
+      "final": 0.31272727272727274,
+      "capec_path": "capec_graphs\\CAPEC_116.gml",
+      "baseline_mean": 0.12385986321316622,
+      "baseline_std": 0.02532595794061366,
+      "z_score_vs_baseline": 7.457463306995718,
+      "suspicious": true
+    }
+  ],
+  "sequence_action_star_user_50.graphml": [
+    {
+      "capec_id": "114",
+      "name": "Authentication Abuse",
+      "description": "An attacker obtains unauthorized access to an application, service or device either through knowledge of the inherent weaknesses of an authentication mechanism, or by exploiting a flaw in the authentication scheme's implementation. In such an attack an authentication mechanism is functioning but a carefully controlled sequence of events causes the mechanism to grant access to the attacker.",
+      "severity": "Medium",
+      "likelihood": "",
+      "related_attack_patterns": [],
+      "consequences": [],
+      "mitigations": [],
+      "related_weaknesses": [
+        "287",
+        "1244"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3326086956521739,
+      "final": 0.31304347826086953,
+      "capec_path": "capec_graphs\\CAPEC_114.gml",
+      "baseline_mean": 0.10380684196873993,
+      "baseline_std": 0.037699740482794133,
+      "z_score_vs_baseline": 5.550081461105604,
+      "suspicious": true
+    },
+    {
+      "capec_id": "115",
+      "name": "Authentication Bypass",
+      "description": "An attacker gains access to application, service, or device with the privileges of an authorized or privileged user by evading or circumventing an authentication mechanism. The attacker is therefore able to access protected data without authentication ever having taken place.",
+      "severity": "Medium",
+      "likelihood": "",
+      "related_attack_patterns": [],
+      "consequences": [],
+      "mitigations": [],
+      "related_weaknesses": [
+        "287"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3326086956521739,
+      "final": 0.31304347826086953,
+      "capec_path": "capec_graphs\\CAPEC_115.gml",
+      "baseline_mean": 0.10380684196873993,
+      "baseline_std": 0.037699740482794133,
+      "z_score_vs_baseline": 5.550081461105604,
+      "suspicious": true
+    },
+    {
+      "capec_id": "116",
+      "name": "Excavation",
+      "description": "An adversary actively probes the target in a manner that is designed to solicit information that could be leveraged for malicious purposes.",
+      "severity": "Medium",
+      "likelihood": "High",
+      "related_attack_patterns": [
+        {
+          "capec_id": "163",
+          "nature": "CanPrecede"
+        }
+      ],
+      "consequences": [
+        {
+          "scope": [
+            "Confidentiality"
+          ],
+          "impact": "Read Data"
+        }
+      ],
+      "mitigations": [
+        "Minimize error/response output to only what is necessary for functional use or corrective language.",
+        "Remove potentially sensitive information that is not necessary for the application's functionality."
+      ],
+      "related_weaknesses": [
+        "200",
+        "1243"
+      ],
+      "vf2": 0.3,
+      "ged_sim": 0.3326086956521739,
+      "final": 0.31304347826086953,
+      "capec_path": "capec_graphs\\CAPEC_116.gml",
+      "baseline_mean": 0.10380684196873993,
+      "baseline_std": 0.037699740482794133,
+      "z_score_vs_baseline": 5.550081461105604,
+      "suspicious": true
+    }
+  ]
+}

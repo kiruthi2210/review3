@@ -1,0 +1,47 @@
+{
+  "sequence_action_star_user_12.graphml": {
+    "attack_present": true,
+    "attack_type": "Policy Violation / Path Traversal",
+    "capec_reference": ["CAPEC-233", "CAPEC-118"]
+  },
+  "sequence_action_star_user_13.graphml": {
+    "attack_present": true,
+    "attack_type": "Cross-Site Scripting / File Upload Misuse",
+    "capec_reference": ["CAPEC-63", "CAPEC-152"]
+  },
+  "sequence_action_star_user_25.graphml": {
+    "attack_present": true,
+    "attack_type": "Unauthorized Password Reset / Insider Data Exfiltration",
+    "capec_reference": ["CAPEC-560", "CAPEC-118"]
+  },
+  "sequence_action_star_user_27.graphml": {
+    "attack_present": true,
+    "attack_type": "Privilege Escalation / Unauthorized Configuration Change",
+    "capec_reference": ["CAPEC-117", "CAPEC-233"]
+  },
+  "sequence_action_star_user_28.graphml": {
+    "attack_present": false,
+    "attack_type": "Benign User Session (No Attack)",
+    "capec_reference": []
+  },
+  "sequence_action_star_user_37.graphml": {
+    "attack_present": true,
+    "attack_type": "Distributed Denial of Service (DoS) Flooding",
+    "capec_reference": ["CAPEC-488"]
+  },
+  "sequence_action_star_user_39.graphml": {
+    "attack_present": true,
+    "attack_type": "Authentication Abuse and DoS Mix",
+    "capec_reference": ["CAPEC-560", "CAPEC-125"]
+  },
+  "sequence_action_star_user_45.graphml": {
+    "attack_present": true,
+    "attack_type": "Authentication Bypass Attempt",
+    "capec_reference": ["CAPEC-115"]
+  },
+  "sequence_action_star_user_50.graphml": {
+    "attack_present": true,
+    "attack_type": "Malware-triggered Data Exfiltration",
+    "capec_reference": ["CAPEC-571"]
+  }
+}
